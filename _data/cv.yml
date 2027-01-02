@@ -169,6 +169,14 @@ cv:
         icon: fa-solid fa-tv
         keywords: "Video Games, Card Games, Tabletop RPGs (like Dungeons and Dragons)"
     References:
+      - name: Sam Nelms
+        icon: fa-solid fa-cat
+        reference: Store manager during employment at Squishable, Inc. in both Winter 2025 and Winter 2026. Contact her at 703-626-4834
+
+      - name: Jamaal Spearman
+        icon: fa-solid fa-laptop
+        reference: Supervisor during internship at AGE Solutions in Summer 2026. Automation and Software Development, Lead. Contact him at jamaal.spearman@age.solutions or 571-616-8290
+
       - name: Professor John Otten
         icon: fa-solid fa-feather-pointed
         reference: Professor of Computer Science at George Mason University. I was a student in his class regarding law and ethics in the field of computer science. Contact him at jotten2@gmu.edu
